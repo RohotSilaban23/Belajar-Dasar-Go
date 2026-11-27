@@ -19,4 +19,13 @@ func main() {
 	//type data B0olean
 	var exist bool = true
 	fmt.Printf("exist? %t \n", exist)
+
+	//Type data string, Bisa menggunakan "", dan ``.
+	var message = `Nama saya "John Wick".
+	Salam kenal.
+	Mari belajar "Golang".`
+
+	fmt.Println(message)
+
+	
 }
